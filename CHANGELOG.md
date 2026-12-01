@@ -1,5 +1,13 @@
 # Changelog
 
+### Dependencies
+
+* [workspace](https://github.com/npm/cli/releases/tag/arborist-v10.0.6): `@npmcli/arborist@10.0.6`
+* [workspace](https://github.com/npm/cli/releases/tag/libnpmdiff-v9.0.6): `libnpmdiff@9.0.6`
+* [workspace](https://github.com/npm/cli/releases/tag/libnpmexec-v11.0.7): `libnpmexec@11.0.7`
+* [workspace](https://github.com/npm/cli/releases/tag/libnpmfund-v8.0.6): `libnpmfund@8.0.6`
+* [workspace](https://github.com/npm/cli/releases/tag/libnpmpack-v10.0.6): `libnpmpack@10.0.6`
+
 ## [12.2.3](https://github.com/npm/cli/compare/v12.2.2...v12.2.3) (2026-11-11)
 ### Bug Fixes
 * [`8f92e74`](https://github.com/npm/cli/commit/8f92e740ee1547568779284005454ce2f1a5e58b) [#10117](https://github.com/npm/cli/pull/10117) unpublish: refuse to unpublish a version when registry has no versions (#10117) (@meganemura)
